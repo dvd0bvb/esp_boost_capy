@@ -1,0 +1,5 @@
+version: "0.1.0"
+description: "Boost.capy wrapped as an ESP-IDF component"
+url: "https://github.com/dvd0bvb/esp_boost_capy"
+dependencies:
+  idf: ">=6.1"
