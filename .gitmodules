@@ -1,0 +1,4 @@
+[submodule "capy"]
+	path = capy
+	url = https://github.com/cppalliance/capy.git
+	branch = master
