@@ -1,0 +1,9 @@
+menu "ESP Boost Capy Configuration"
+    config BOOST_CAPY_CXX_FEATURE_ENABLED
+        bool
+        select COMPILER_CXX_EXCEPTIONS
+        select COMPILER_CXX_RTTI
+        default y
+        help
+            Enable C++ run-time type info feature and C++ exception feature.
+endmenu
